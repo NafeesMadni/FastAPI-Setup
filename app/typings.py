@@ -1,10 +1,7 @@
 from datetime import datetime
 from typing import Optional
 
-from fastapi import FastAPI
 from pydantic import BaseModel, Field
-
-app = FastAPI(title="TODO List API")
 
 
 class TodoBase(BaseModel):
